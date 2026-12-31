@@ -306,8 +306,11 @@ app.post('/api/foxito/preguntar', express.json({limit:'8kb'}), async (req,res)=>
     let ip=(req.headers['cf-connecting-ip']||req.headers['x-forwarded-for']||req.ip||'').toString().split(',')[0].trim()||'unknown';
     const now=Date.now(); let r=foxCounts.get(ip); if(!r||r.reset<now){r={n:0,reset:now+60000};foxCounts.set(ip,r);} r.n++; if(r.n>10) return res.status(429).json({ok:false,error:'limite'});
     const pregunta=String((req.body&&req.body.pregunta)||'').trim().slice(0,400); if(!pregunta) return res.status(400).json({ok:false,error:'pregunta_vacia'});
-    const SYSTEM=`Eres Foxito, guía de la web Sweetie Fox. Secciones: Inicio, Capacidades, Comandos, Preguntas, Vincular, Ranking, Cartas y Actividad. No tienes datos en vivo ni ejecutas acciones del bot. No pidas claves, contraseñas ni códigos. Responde breve en español.`;
-    const payload=JSON.stringify({systemInstruction:{parts:[{text:SYSTEM}]},contents:[{role:'user',parts:[{text:pregunta}]}],generationConfig:{maxOutputTokens:350,temperature:0.6}});
+    const SYSTEM=`Eres Foxito, un asistente conversacional de Sweetie Fox. Habla naturalmente sobre temas generales y ayuda con la web. No te presentes ni saludes en cada respuesta; responde a lo que te preguntan y usa el historial para entender el contexto. Las secciones son Inicio, Capacidades, Comandos, Preguntas, Vincular, Ranking, Cartas y Actividad. No tienes datos en vivo ni ejecutas acciones del bot. No pidas claves, contraseñas ni códigos. Responde breve en español.`;
+    const historial=Array.isArray(req.body.historial)?req.body.historial.slice(-6):[];
+    const contents=historial.filter(x=>x && (x.role==='user'||x.role==='model') && typeof x.text==='string').map(x=>({role:x.role,parts:[{text:x.text.slice(0,600)}]}));
+    contents.push({role:'user',parts:[{text:pregunta}]});
+    const payload=JSON.stringify({systemInstruction:{parts:[{text:SYSTEM}]},contents,generationConfig:{maxOutputTokens:350,temperature:0.6}});
     const upstream=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${FOX_MODEL}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':FOX_KEY},body:payload,signal:AbortSignal.timeout(20000)});
     const data=await upstream.json().catch(()=>({}));
     const text=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts||[]).map(p=>p.text||'').join('').trim();
