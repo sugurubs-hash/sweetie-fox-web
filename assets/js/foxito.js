@@ -19,17 +19,22 @@ if(!document.getElementById('fox-chibi')){
  btn.addEventListener('click',function(){toggle(!panel.classList.contains('open'))});
  close.addEventListener('click',function(){toggle(false);btn.focus()});
  function add(text,who){var d=document.createElement('div');d.className='fox-msg '+who;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight}
- var busy=false;
+ var busy=false, historial=[];
+ var send=form.querySelector('button[type="submit"]');
  async function ask(text){
-  text=text.trim(); if(!text || busy)return; add(text,'user'); busy=true;
+  text=text.trim(); if(!text || busy)return false;
+  add(text,'user'); busy=true; send.disabled=true; send.textContent='Pensando…';
+  var waiting=document.createElement('div');waiting.className='fox-msg bot';waiting.textContent='Pensando…';log.appendChild(waiting);log.scrollTop=log.scrollHeight;
   try {
-   var r=await fetch('/api/foxito/preguntar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pregunta:text})});
+   var r=await fetch('/api/foxito/preguntar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pregunta:text,historial:historial})});
    var data=await r.json();
-   if(!r.ok || typeof data.respuesta!=='string') throw new Error('unavailable');
-   add(data.respuesta,'bot');
-  } catch (_) { add('No puedo conectarme ahora. Probá de nuevo más tarde.', 'bot'); }
-  finally {busy=false;}
+   if(!r.ok || typeof data.respuesta!=='string') throw new Error(data.error || 'unavailable');
+   waiting.remove();add(data.respuesta,'bot');
+   historial.push({role:'user',text:text},{role:'model',text:data.respuesta});historial=historial.slice(-6);
+  } catch (err) { waiting.remove();add(err.message==='limite'?'Llegué al límite temporal. Esperá un minuto y probá otra vez.':'No pude conectar con Gemini. Probá de nuevo en un momento.', 'bot'); }
+  finally {busy=false;send.disabled=false;send.textContent='Enviar';}
+  return true;
  }
- form.addEventListener('submit',function(e){e.preventDefault();ask(input.value);input.value=''});
+ form.addEventListener('submit',function(e){e.preventDefault();var text=input.value.trim();if(!text||busy)return;input.value='';ask(text)});
  document.querySelectorAll('[data-q]').forEach(function(b){b.addEventListener('click',function(){ask(b.getAttribute('data-q'))})});
 })();
