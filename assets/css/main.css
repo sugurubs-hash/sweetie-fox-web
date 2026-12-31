@@ -1717,3 +1717,515 @@ ul, ol {
     justify-content: space-between;
   }
 }
+
+
+/* SWEETIE FOX - FOX CYBER REDESIGN (overlay decorativo, solo visual) */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap');
+body::before{
+  background:
+    radial-gradient(ellipse 90% 55% at 85% -5%, rgba(255,110,0,.22), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 8% 95%, rgba(0,229,255,.10), transparent 55%),
+    radial-gradient(circle at 50% 38%, rgba(255,60,0,.10), transparent 55%),
+    radial-gradient(circle at 78% 72%, rgba(255,170,0,.08), transparent 45%),
+    linear-gradient(160deg,#120B06 0%,#0B0A08 38%,#071012 72%,#0D0805 100%) !important;
+}
+body::after{
+  opacity:.5 !important;
+  background-image:
+    radial-gradient(1.5px 1.5px at 22px 34px, rgba(255,180,90,.55), transparent 60%),
+    radial-gradient(1px 1px at 74px 12px, rgba(120,240,255,.5), transparent 60%),
+    radial-gradient(1px 1px at 46px 78px, rgba(255,255,255,.45), transparent 60%),
+    radial-gradient(1.5px 1.5px at 96px 56px, rgba(255,120,40,.5), transparent 60%),
+    repeating-linear-gradient(135deg, rgba(255,140,40,.018) 0 1px, transparent 1px 18px) !important;
+  background-size:110px 110px,130px 130px,90px 90px,150px 150px,auto !important;
+}
+.hero-headline,.section-headline,.feature-panel-title,.brand-link{font-family:"Orbitron","Inter",sans-serif !important; letter-spacing:.01em;}
+.hero-headline{
+  background:linear-gradient(180deg,#FFF7EA 0%,#FFD9A8 34%,#FF7A1A 62%,#FF3D00 82%,#00E5FF 130%) !important;
+  -webkit-background-clip:text !important; background-clip:text !important;
+  filter:drop-shadow(0 0 22px rgba(255,110,0,.35));
+  text-transform:uppercase;
+}
+.section-label,.feature-tag{font-family:"Rajdhani",sans-serif !important; letter-spacing:.22em !important;}
+body{font-family:"Rajdhani","Inter",sans-serif !important;}
+.cmd-name,.metric-num,.code-digits-large{font-family:"Orbitron",monospace !important;}
+.site-header{
+  background:linear-gradient(180deg,rgba(18,11,6,.92),rgba(10,8,6,.86)) !important;
+  border-bottom:1px solid rgba(255,125,20,.35) !important;
+  box-shadow:0 10px 40px rgba(0,0,0,.6),0 1px 0 rgba(0,229,255,.18), inset 0 -1px 0 rgba(255,110,0,.25) !important;
+  position:sticky;
+}
+.brand-mark{width:44px;height:44px;filter:drop-shadow(0 0 6px rgba(255,110,0,.9)) drop-shadow(0 0 18px rgba(0,229,255,.45)) !important;}
+.brand-link span{background:linear-gradient(90deg,#FFF3E0,#FF9A3D 55%,#00E5FF);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:uppercase;font-size:1.05rem;}
+.nav-link.active{
+  background:linear-gradient(135deg,rgba(255,106,0,.95),rgba(255,45,85,.75)) !important;
+  border-color:rgba(255,200,150,.7) !important;
+  box-shadow:0 0 0 1px rgba(0,229,255,.35),0 6px 22px rgba(255,90,0,.45) !important;
+  clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+}
+.nav-link:hover{color:#FFD9A8 !important; box-shadow:inset 0 -2px 0 #00E5FF;}
+.btn-primary{
+  background:linear-gradient(135deg,#FF8A00,#FF3D00 55%,#FF2A6A) !important;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+  box-shadow:0 0 0 1px rgba(255,190,120,.55),0 10px 28px rgba(255,80,0,.45),0 0 28px rgba(255,110,0,.35) !important;
+  text-transform:uppercase; letter-spacing:.08em; font-family:"Orbitron",sans-serif; font-size:.78rem;
+}
+.btn-primary:hover:not(:disabled){filter:brightness(1.15) saturate(1.2); box-shadow:0 0 0 1px rgba(0,229,255,.7),0 14px 36px rgba(255,80,0,.6),0 0 42px rgba(0,229,255,.35) !important;}
+.btn-secondary{
+  background:linear-gradient(145deg,rgba(30,18,8,.9),rgba(10,14,16,.92)) !important;
+  border:1px solid rgba(255,140,50,.45) !important;
+  clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  text-transform:uppercase; letter-spacing:.08em;
+}
+.btn-secondary:hover{border-color:#00E5FF !important; box-shadow:0 0 22px rgba(0,229,255,.25) !important; color:#BFF6FF !important;}
+.feature-panel::after,.cmd-card::after,.metric-cell::after{
+  content:"" !important; position:absolute; top:-9px; right:18px; width:34px; height:16px; pointer-events:none; z-index:2;
+  background:linear-gradient(135deg,#FF7A1A 0 45%, transparent 46%), linear-gradient(225deg,#FF3D00 0 45%, transparent 46%);
+  clip-path:polygon(0 100%,18% 0,38% 58%,50% 18%,62% 58%,82% 0,100% 100%);
+  filter:drop-shadow(0 0 6px rgba(255,110,0,.8));
+  opacity:.95;
+}
+.feature-panel,.hero-preview-box,.pair-card{
+  border:1px solid rgba(255,130,30,.35) !important;
+  box-shadow:0 0 0 1px rgba(0,229,255,.08),0 22px 55px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,200,140,.18), inset 0 -18px 32px -18px rgba(255,80,0,.45) !important;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(255,110,0,.20), transparent 42%),
+    radial-gradient(circle at 6% 108%, rgba(0,229,255,.14), transparent 45%),
+    linear-gradient(145deg, rgba(26,16,8,.92), rgba(9,11,12,.96)) !important;
+}
+.feature-panel:hover,.cmd-card:hover{border-color:#00E5FF !important; box-shadow:0 0 0 1px rgba(0,229,255,.5),0 22px 50px rgba(0,0,0,.6),0 0 30px rgba(255,110,0,.28) !important;}
+.badge-fox{
+  background:linear-gradient(90deg,rgba(255,106,0,.25),rgba(0,229,255,.14)) !important;
+  border:1px solid rgba(255,150,60,.6) !important; color:#FFE0B3 !important;
+  clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);
+  text-transform:uppercase; letter-spacing:.14em;
+}
+.metric-cell{clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);}
+.metric-num{color:#FFB066 !important; text-shadow:0 0 18px rgba(255,110,0,.6),0 0 34px rgba(0,229,255,.25) !important;}
+.metric-label{color:#7DEFFF !important; letter-spacing:.18em;}
+.hero-preview-box{border-radius:6px !important;}
+.terminal-header{border-bottom:1px solid rgba(0,229,255,.25) !important;}
+.term-prompt{color:#00E5FF !important; text-shadow:0 0 10px rgba(0,229,255,.8);}
+.term-cmd{color:#FFD9A8 !important;}
+.term-output{color:#9EE8FF !important;}
+.input-field,.country-select-btn{
+  border:1px solid rgba(255,140,50,.45) !important;
+  background:linear-gradient(180deg,rgba(20,12,6,.92),rgba(8,12,14,.95)) !important;
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+}
+.input-field:focus,.country-select-btn:hover{border-color:#00E5FF !important; box-shadow:0 0 0 3px rgba(0,229,255,.18),0 0 24px rgba(255,110,0,.25) !important;}
+.tab-btn.active{background:linear-gradient(135deg,#FF6A00,#FF2A4D) !important; box-shadow:0 0 22px rgba(255,90,0,.5), inset 0 0 0 1px rgba(0,229,255,.4) !important; clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);}
+.cmd-name{color:#FF9A3D !important; text-shadow:0 0 14px rgba(255,110,0,.55);}
+.cmd-category-tag{border:1px solid rgba(0,229,255,.35); color:#7DEFFF !important; background:rgba(0,229,255,.08) !important;}
+.cmd-copy-btn:hover{border-color:#00E5FF !important; color:#BFF6FF !important; box-shadow:0 0 16px rgba(0,229,255,.3);}
+.code-display-box{border:2px solid rgba(255,140,40,.8) !important; box-shadow:0 0 45px rgba(255,90,0,.45),0 0 90px rgba(0,229,255,.18), inset 0 0 40px rgba(255,90,0,.12) !important; clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px);}
+.code-digits-large{color:#FFC27A !important; text-shadow:0 0 18px rgba(255,110,0,.9),0 0 45px rgba(0,229,255,.45) !important;}
+.step-num,.stepper-progress-step.active b{clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px); border-radius:0 !important;}
+.phone-prefix-chip{border-color:rgba(0,229,255,.55) !important; color:#7DEFFF !important;}
+.data-table th{background:linear-gradient(90deg,rgba(255,90,0,.28),rgba(0,229,255,.14)) !important; color:#FFE0B3 !important; letter-spacing:.14em;}
+.data-table tr:hover td{background:rgba(255,110,0,.10) !important;}
+.podium-box.rank-1{box-shadow:0 0 40px rgba(255,180,0,.45),0 0 70px rgba(255,90,0,.25) !important;}
+.podium-score{color:#FF9A3D !important;}
+.site-footer{background:linear-gradient(180deg,rgba(14,9,5,.95),#07090A) !important; border-top:1px solid rgba(255,130,30,.4) !important; box-shadow:inset 0 1px 0 rgba(0,229,255,.25);}
+.footer-link:hover{color:#FF9A3D !important; text-shadow:0 0 12px rgba(255,110,0,.6);}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#FF7A1A,#FF2A4D,#00B8D9) !important;}
+/* Gacha cards (album/cartas inline styles use vars, this layers glow) */
+.gacha-card-item{border:1px solid rgba(255,130,30,.35) !important; box-shadow:0 10px 28px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,200,140,.16) !important; position:relative;}
+.gacha-card-item.rarity-ur{box-shadow:0 0 28px rgba(255,190,0,.45),0 0 55px rgba(255,90,0,.30) !important;}
+.gacha-card-item.rarity-ssr{box-shadow:0 0 22px rgba(255,110,0,.35) !important;}
+.gacha-card-item:hover{border-color:#00E5FF !important;}
+.inspect-modal-box{border:1px solid rgba(255,140,50,.6) !important; box-shadow:0 0 40px rgba(255,90,0,.45),0 0 70px rgba(0,229,255,.20) !important;}
+.battle-countdown-card{border:1px solid rgba(255,140,50,.55) !important; box-shadow:0 0 30px rgba(255,90,0,.30) !important;}
+.prize-pill{border:1px solid rgba(255,140,50,.35) !important;}
+/* Light mode legibility */
+[data-theme="light"] body::before{background:radial-gradient(circle at 80% 8%,rgba(255,110,0,.18),transparent 45%),radial-gradient(circle at 12% 90%,rgba(0,180,220,.14),transparent 45%),linear-gradient(160deg,#FFF6E9,#FFF1DD 55%,#EAF7FA) !important;}
+[data-theme="light"] .hero-headline{background:linear-gradient(180deg,#3A1E00,#B34700 55%,#0088A3) !important;-webkit-background-clip:text !important;background-clip:text !important;color:transparent !important;}
+[data-theme="light"] .section-headline,[data-theme="light"] .feature-panel-title{color:#2B1600 !important;}
+[data-theme="light"] .feature-panel,[data-theme="light"] .cmd-card,[data-theme="light"] .metric-cell,[data-theme="light"] .hero-preview-box,[data-theme="light"] .pair-card{background:linear-gradient(145deg,#FFFFFF,#FFF3E2) !important;border-color:rgba(255,110,0,.45) !important;}
+[data-theme="light"] .feature-panel-desc,[data-theme="light"] .section-desc,[data-theme="light"] .hero-sub,[data-theme="light"] .cmd-desc{color:#5C4632 !important;}
+[data-theme="light"] .term-output{color:#005E73 !important;}
+[data-theme="light"] .input-field,[data-theme="light"] .country-select-btn{background:#FFFFFF !important;color:#2B1600 !important;}
+[data-theme="light"] .brand-link span{background:linear-gradient(90deg,#7A2E00,#E85D04 55%,#007A8A);-webkit-background-clip:text;background-clip:text;color:transparent;}
+
+
+/* ============ FOX BIOME v2 - super decorado, solo visual ============ */
+/* Capas del bioma: bosque ember, troncos HUD, brasas flotantes, huellas */
+
+/* Brasas flotantes animadas sobre todo el fondo (respeto reduced-motion del base) */
+body{overflow-x:hidden;}
+.main-content{position:relative;}
+.main-content::before{
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:0; opacity:.9;
+  background-image:
+    radial-gradient(3px 3px at 8% 12%, rgba(255,170,60,.9), transparent 65%),
+    radial-gradient(2px 2px at 22% 38%, rgba(0,229,255,.8), transparent 65%),
+    radial-gradient(4px 4px at 38% 8%, rgba(255,110,0,.75), transparent 65%),
+    radial-gradient(2px 2px at 55% 28%, rgba(255,200,120,.8), transparent 65%),
+    radial-gradient(3px 3px at 68% 55%, rgba(0,229,255,.65), transparent 65%),
+    radial-gradient(2px 2px at 82% 18%, rgba(255,140,40,.9), transparent 65%),
+    radial-gradient(3px 3px at 91% 42%, rgba(255,80,60,.7), transparent 65%),
+    radial-gradient(2px 2px at 15% 72%, rgba(255,170,60,.7), transparent 65%),
+    radial-gradient(3px 3px at 48% 82%, rgba(0,229,255,.55), transparent 65%),
+    radial-gradient(2px 2px at 76% 88%, rgba(255,150,50,.8), transparent 65%);
+  animation:foxEmberFloat 9s ease-in-out infinite alternate;
+}
+@keyframes foxEmberFloat{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+.main-content>*{position:relative; z-index:1;}
+
+/* Siluetas de colas de fuego en esquinas del hero */
+.hero{overflow:visible;}
+.hero::before{
+  content:""; position:absolute; right:-30px; top:-20px; width:340px; height:240px; pointer-events:none; opacity:.55;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 240'%3E%3Cpath d='M330 20 C250 40 190 90 170 150 C150 205 185 235 120 225 C70 217 55 175 95 140 C55 150 25 130 30 95 C35 60 80 55 105 75 C85 45 110 15 150 22 C210 8 280 5 330 20 Z' fill='%23FF6A00' fill-opacity='.35'/%3E%3Cpath d='M320 45 C260 65 215 105 200 150 C190 180 210 200 170 195 C135 190 125 160 150 135 C120 140 100 120 110 95 C120 70 155 70 175 88 C165 62 190 42 225 48 C260 38 300 38 320 45 Z' fill='%23FFB066' fill-opacity='.45'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 18px rgba(255,110,0,.55));
+}
+.hero::after{
+  content:""; position:absolute; left:-24px; bottom:-16px; width:280px; height:190px; pointer-events:none; opacity:.4; transform:scaleX(-1);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 240'%3E%3Cpath d='M330 20 C250 40 190 90 170 150 C150 205 185 235 120 225 C70 217 55 175 95 140 C55 150 25 130 30 95 C35 60 80 55 105 75 C85 45 110 15 150 22 C210 8 280 5 330 20 Z' fill='%2300C8E8' fill-opacity='.5'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 16px rgba(0,229,255,.5));
+}
+
+/* Huellas de zorro decorativas en secciones y footer */
+.section{position:relative;}
+.section-title-wrap::after{
+  content:""; display:block; width:180px; height:22px; margin-top:10px; opacity:.85;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 22'%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='18' cy='13' rx='7' ry='5'/%3E%3Cellipse cx='10' cy='6' rx='2.6' ry='3.4'/%3E%3Cellipse cx='16' cy='3.5' rx='2.6' ry='3.4'/%3E%3Cellipse cx='23' cy='4' rx='2.6' ry='3.4'/%3E%3Cellipse cx='29' cy='7' rx='2.6' ry='3.4'/%3E%3C/g%3E%3Cg fill='%2300D8F0' opacity='.85'%3E%3Cellipse cx='78' cy='13' rx='7' ry='5'/%3E%3Cellipse cx='70' cy='6' rx='2.6' ry='3.4'/%3E%3Cellipse cx='76' cy='3.5' rx='2.6' ry='3.4'/%3E%3Cellipse cx='83' cy='4' rx='2.6' ry='3.4'/%3E%3Cellipse cx='89' cy='7' rx='2.6' ry='3.4'/%3E%3C/g%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='138' cy='13' rx='7' ry='5'/%3E%3Cellipse cx='130' cy='6' rx='2.6' ry='3.4'/%3E%3Cellipse cx='136' cy='3.5' rx='2.6' ry='3.4'/%3E%3Cellipse cx='143' cy='4' rx='2.6' ry='3.4'/%3E%3Cellipse cx='149' cy='7' rx='2.6' ry='3.4'/%3E%3C/g%3E%3C/svg%3E") left center/contain no-repeat;
+  filter:drop-shadow(0 0 6px rgba(255,120,20,.6));
+}
+.site-footer::before{
+  content:""; display:block; height:26px; opacity:.7;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 26'%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='20' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='11' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='18' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='26' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='33' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%2300D8F0'%3E%3Cellipse cx='95' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='86' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='93' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='101' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='108' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='170' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='161' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='168' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='176' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='183' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%2300D8F0'%3E%3Cellipse cx='245' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='236' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='243' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='251' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='258' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='320' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='311' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='318' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='326' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='333' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%2300D8F0'%3E%3Cellipse cx='395' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='386' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='393' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='401' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='408' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%23FF8A2A'%3E%3Cellipse cx='470' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='461' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='468' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='476' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='483' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3Cg fill='%2300D8F0'%3E%3Cellipse cx='545' cy='15' rx='8' ry='6'/%3E%3Cellipse cx='536' cy='7' rx='3' ry='4'/%3E%3Cellipse cx='543' cy='4' rx='3' ry='4'/%3E%3Cellipse cx='551' cy='5' rx='3' ry='4'/%3E%3Cellipse cx='558' cy='8' rx='3' ry='4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* Esquinas HUD en panels grandes (circuitos) */
+.feature-panel,.pair-card,.hero-preview-box,.table-container{
+  background-image:
+    linear-gradient(rgba(0,229,255,.20),rgba(0,229,255,.20)),
+    linear-gradient(rgba(0,229,255,.20),rgba(0,229,255,.20)),
+    linear-gradient(rgba(255,130,30,.55),rgba(255,130,30,.55)),
+    linear-gradient(rgba(255,130,30,.55),rgba(255,130,30,.55)),
+    radial-gradient(circle at 92% 0%, rgba(255,110,0,.20), transparent 42%),
+    radial-gradient(circle at 6% 108%, rgba(0,229,255,.14), transparent 45%),
+    linear-gradient(145deg, rgba(26,16,8,.92), rgba(9,11,12,.96)) !important;
+  background-size:26px 2px,2px 26px,26px 2px,2px 26px,auto,auto,auto !important;
+  background-position:12px 12px,12px 12px,calc(100% - 12px) calc(100% - 12px),calc(100% - 12px) calc(100% - 12px),0 0,0 0,0 0 !important;
+  background-repeat:no-repeat !important;
+}
+
+/* Subrayado ember/holo en titulos de seccion */
+.section-headline{padding-bottom:12px; position:relative;}
+.section-headline::after{content:""; position:absolute; left:0; bottom:0; width:120px; height:3px; background:linear-gradient(90deg,#FF7A1A,#FF2A6A,#00E5FF,transparent); box-shadow:0 0 14px rgba(255,110,0,.7);}
+
+/* Feature panels: numero fantasma zorro gigante de fondo */
+.feature-panel .feature-panel-header{position:relative; z-index:1;}
+.feature-panel{overflow:hidden;}
+.asymmetric-grid .feature-panel:nth-child(1)::before,
+.asymmetric-grid .feature-panel:nth-child(2)::before{
+  content:""; position:absolute; right:-18px; bottom:-14px; width:150px; height:110px; opacity:.20; pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'%3E%3Cpolygon points='10,8 28,22 16,34' fill='%23FF8A2A'/%3E%3Cpolygon points='90,8 72,22 84,34' fill='%23FF5C00'/%3E%3Cpolygon points='28,22 50,30 72,22 50,62 18,48' fill='%23FF7A1A'/%3E%3Cpolygon points='18,48 50,62 82,48 50,74' fill='%23FFE8CC'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* Cmd cards: orejas dobles + brillo que cruza al hover */
+.cmd-card{overflow:hidden;}
+.cmd-card::before{
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity .25s ease;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,190,110,.22) 48%,rgba(0,229,255,.18) 55%,transparent 70%);
+  background-size:250% 100%; background-position:120% 0;
+}
+.cmd-card:hover::before{opacity:1; background-position:-40% 0; transition:opacity .25s ease, background-position .7s ease;}
+
+/* Gacha: brillo sweep + marco ember reforzado por rareza */
+.gacha-card-item::after{
+  content:""; position:absolute; top:0; bottom:0; width:55%; left:-70%; pointer-events:none; z-index:3;
+  background:linear-gradient(105deg,transparent,rgba(255,220,170,.35),rgba(0,229,255,.22),transparent);
+  transform:skewX(-18deg); transition:left .65s ease;
+}
+.gacha-card-item:hover::after{left:115%;}
+.gacha-card-item.rarity-ur{outline:1px solid rgba(255,200,60,.75); outline-offset:-1px;}
+.gacha-card-item.rarity-ssr{outline:1px solid rgba(255,140,50,.55); outline-offset:-1px;}
+
+/* Ranking: corona de rombos ember en el 1er puesto */
+.podium-box.rank-1::before{
+  content:""; display:block; width:54px; height:22px; margin:0 auto 6px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 22'%3E%3Cpolygon points='4,20 10,4 20,14 27,2 34,14 44,4 50,20' fill='%23FFB020'/%3E%3Ccircle cx='10' cy='4' r='3' fill='%2300E5FF'/%3E%3Ccircle cx='27' cy='2' r='3.5' fill='%23FFF3D0'/%3E%3Ccircle cx='44' cy='4' r='3' fill='%2300E5FF'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 8px rgba(255,180,0,.8));
+}
+
+/* Vincular: linea de pasos con huellas y pulso holo */
+.pairing-steps-list{position:relative;}
+.pairing-step{position:relative; padding-left:6px;}
+.pairing-step:not(:last-child)::after{
+  content:""; position:absolute; left:21px; top:38px; bottom:-14px; width:2px;
+  background:repeating-linear-gradient(180deg,#FF8A2A 0 6px,transparent 6px 12px); opacity:.65;
+  box-shadow:0 0 8px rgba(255,110,0,.5);
+}
+.code-display-box::before{
+  content:""; display:block; width:64px; height:44px; margin:0 auto 4px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 72'%3E%3Cpolygon points='12,6 30,24 18,36' fill='%23FF8A2A'/%3E%3Cpolygon points='88,6 70,24 82,36' fill='%23FF5C00'/%3E%3Cpolygon points='30,24 50,32 70,24 50,58 20,44' fill='%23FF7A1A'/%3E%3Cpolygon points='20,44 50,58 80,44 50,68' fill='%23FFE8CC'/%3E%3Ccircle cx='38' cy='42' r='4' fill='%2300E5FF'/%3E%3Ccircle cx='62' cy='42' r='4' fill='%2300E5FF'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 12px rgba(255,120,20,.8));
+}
+
+/* Actividad: feeds con marca de garra lateral */
+.feed-item{border-left:3px solid rgba(255,130,30,.65) !important;}
+.feed-item:hover{border-left-color:#00E5FF !important;}
+
+/* Boton primario: pulso de cola suave */
+@keyframes foxBtnPulse{0%,100%{box-shadow:0 0 0 1px rgba(255,190,120,.55),0 10px 28px rgba(255,80,0,.45),0 0 22px rgba(255,110,0,.30)}50%{box-shadow:0 0 0 1px rgba(0,229,255,.65),0 12px 32px rgba(255,80,0,.55),0 0 38px rgba(0,229,255,.30)}}
+.btn-primary{animation:foxBtnPulse 2.6s ease-in-out infinite;}
+.btn-primary:hover:not(:disabled){animation:none;}
+
+/* Scroll-margin para que el header sticky no tape titulos */
+section[id]{scroll-margin-top:84px;}
+
+/* Modo claro: el bioma se mantiene pero suave */
+[data-theme="light"] .hero::before{opacity:.28;}
+[data-theme="light"] .hero::after{opacity:.22;}
+[data-theme="light"] .feature-panel,[data-theme="light"] .pair-card,[data-theme="light"] .hero-preview-box{background-image:linear-gradient(rgba(0,140,170,.35),rgba(0,140,170,.35)),linear-gradient(rgba(0,140,170,.35),rgba(0,140,170,.35)),linear-gradient(rgba(255,110,0,.6),rgba(255,110,0,.6)),linear-gradient(rgba(255,110,0,.6),rgba(255,110,0,.6)),linear-gradient(145deg,#FFFFFF,#FFF3E2) !important; background-size:26px 2px,2px 26px,26px 2px,2px 26px,auto !important; background-position:12px 12px,12px 12px,calc(100% - 12px) calc(100% - 12px),calc(100% - 12px) calc(100% - 12px),0 0 !important; background-repeat:no-repeat !important;}
+[data-theme="light"] .main-content::before{opacity:.45;}
+
+
+/* ============ FOX CYBER v3 - zorro digital, solo visual ============ */
+/* Tema: Cyber Fox. Sin naturaleza: rejilla digital, circuitos, holo, colas de datos. */
+
+/* Fondo cyber: rejilla + nodos holo + resplandor ember */
+body::before{
+  background:
+    radial-gradient(ellipse 80% 50% at 85% -5%, rgba(255,106,0,.20), transparent 55%),
+    radial-gradient(ellipse 65% 45% at 8% 100%, rgba(0,200,255,.14), transparent 55%),
+    radial-gradient(circle at 50% 40%, rgba(0,229,255,.07), transparent 55%),
+    linear-gradient(165deg,#05070D 0%,#070A12 45%,#0A0508 100%) !important;
+}
+body::after{
+  opacity:.55 !important;
+  background-image:
+    linear-gradient(rgba(0,229,255,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,.055) 1px, transparent 1px),
+    radial-gradient(2px 2px at 30px 40px, rgba(0,229,255,.8), transparent 65%),
+    radial-gradient(2px 2px at 90px 20px, rgba(255,150,50,.85), transparent 65%),
+    radial-gradient(1.5px 1.5px at 60px 100px, rgba(255,255,255,.7), transparent 65%) !important;
+  background-size:44px 44px,44px 44px,120px 120px,150px 150px,100px 100px !important;
+}
+
+/* Nodos de datos flotantes sutiles (cyber, no brasas) */
+.main-content::before{
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:0; opacity:.75;
+  background-image:
+    radial-gradient(2.5px 2.5px at 10% 14%, rgba(0,229,255,.9), transparent 65%),
+    radial-gradient(2px 2px at 26% 42%, rgba(255,150,50,.9), transparent 65%),
+    radial-gradient(2.5px 2.5px at 44% 10%, rgba(0,229,255,.75), transparent 65%),
+    radial-gradient(2px 2px at 62% 30%, rgba(255,255,255,.8), transparent 65%),
+    radial-gradient(2.5px 2.5px at 78% 58%, rgba(0,229,255,.7), transparent 65%),
+    radial-gradient(2px 2px at 90% 20%, rgba(255,150,50,.9), transparent 65%),
+    radial-gradient(2px 2px at 18% 78%, rgba(0,229,255,.65), transparent 65%),
+    radial-gradient(2px 2px at 70% 86%, rgba(255,170,80,.8), transparent 65%);
+  animation:foxDataDrift 10s ease-in-out infinite alternate;
+}
+@keyframes foxDataDrift{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+
+/* Colas de datos del hero: hebras digitales naranja/cian */
+.hero::before,.hero::after{content:none !important; display:none !important;}
+.hero{overflow:visible;}
+.hero::before{
+  content:"" !important; display:block !important; position:absolute; right:-10px; top:-10px; width:360px; height:230px; pointer-events:none; opacity:.6;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 230'%3E%3Cg fill='none' stroke='%23FF7A1A' stroke-width='5' stroke-linecap='round' opacity='.85'%3E%3Cpath d='M350 30 C260 50 200 95 175 140 C155 178 185 205 125 195'%3E%3C/path%3E%3Cpath d='M350 70 C275 88 225 120 205 155 C192 178 210 195 165 190' stroke='%2300E5FF'/%3E%3Cpath d='M350 110 C295 122 255 145 240 172 C232 188 245 200 215 198' stroke='%23FFB066'/%3E%3C/g%3E%3Cg fill='%23FFB066'%3E%3Ccircle cx='55' cy='185' r='6'/%3E%3Ccircle cx='125' cy='195' r='7' fill='%2300E5FF'/%3E%3Ccircle cx='175' cy='140' r='5'/%3E%3Ccircle cx='205' cy='155' r='5' fill='%2300E5FF'/%3E%3Ccircle cx='350' cy='30' r='7'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 16px rgba(255,110,0,.55));
+}
+.hero::after{
+  content:"" !important; display:block !important; position:absolute; left:-6px; bottom:-10px; width:300px; height:190px; pointer-events:none; opacity:.5; transform:scaleX(-1);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 230'%3E%3Cg fill='none' stroke='%2300C8E8' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M350 30 C260 50 200 95 175 140 C155 178 185 205 125 195'/%3E%3Cpath d='M350 80 C280 95 230 125 210 158 C198 180 215 195 170 192' stroke='%23FF8A2A'/%3E%3C/g%3E%3Cg fill='%2300E5FF'%3E%3Ccircle cx='125' cy='195' r='7'/%3E%3Ccircle cx='350' cy='30' r='7'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 14px rgba(0,229,255,.5));
+}
+
+/* Huellas pixel del Fox bajo titulos y en footer (digitales) */
+.section-title-wrap::after{
+  content:""; display:block; width:190px; height:20px; margin-top:10px; opacity:.9;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 20'%3E%3Cg fill='%23FF8A2A'%3E%3Crect x='10' y='11' width='12' height='8' rx='2'/%3E%3Crect x='4' y='4' width='5' height='6'/%3E%3Crect x='12' y='2' width='5' height='6'/%3E%3Crect x='20' y='3' width='5' height='6'/%3E%3Crect x='27' y='6' width='5' height='6'/%3E%3C/g%3E%3Cg fill='%2300E5FF'%3E%3Crect x='75' y='11' width='12' height='8' rx='2'/%3E%3Crect x='69' y='4' width='5' height='6'/%3E%3Crect x='77' y='2' width='5' height='6'/%3E%3Crect x='85' y='3' width='5' height='6'/%3E%3Crect x='92' y='6' width='5' height='6'/%3E%3C/g%3E%3Cg fill='%23FF8A2A'%3E%3Crect x='140' y='11' width='12' height='8' rx='2'/%3E%3Crect x='134' y='4' width='5' height='6'/%3E%3Crect x='142' y='2' width='5' height='6'/%3E%3Crect x='150' y='3' width='5' height='6'/%3E%3Crect x='157' y='6' width='5' height='6'/%3E%3C/g%3E%3C/svg%3E") left center/contain no-repeat;
+  filter:drop-shadow(0 0 6px rgba(255,120,20,.65));
+}
+.site-footer::before{opacity:.65;}
+
+/* Circuitos HUD en panels (cian arriba-izq, ember abajo-der) */
+.feature-panel,.pair-card,.hero-preview-box,.table-container{
+  background-image:
+    linear-gradient(rgba(0,229,255,.5),rgba(0,229,255,.5)),
+    linear-gradient(rgba(0,229,255,.5),rgba(0,229,255,.5)),
+    linear-gradient(rgba(255,130,30,.65),rgba(255,130,30,.65)),
+    linear-gradient(rgba(255,130,30,.65),rgba(255,130,30,.65)),
+    radial-gradient(circle at 92% 0%, rgba(255,110,0,.16), transparent 42%),
+    radial-gradient(circle at 6% 108%, rgba(0,229,255,.12), transparent 45%),
+    linear-gradient(145deg, rgba(10,14,22,.94), rgba(6,8,12,.97)) !important;
+  background-size:28px 2px,2px 28px,28px 2px,2px 28px,auto,auto,auto !important;
+  background-position:12px 12px,12px 12px,calc(100% - 12px) calc(100% - 12px),calc(100% - 12px) calc(100% - 12px),0 0,0 0,0 0 !important;
+  background-repeat:no-repeat !important;
+}
+
+/* Titulos: subrayado de escaneo cyber */
+.section-headline{padding-bottom:12px; position:relative;}
+.section-headline::after{content:""; position:absolute; left:0; bottom:0; width:140px; height:3px; background:linear-gradient(90deg,#FF7A1A,#FF2A6A,#00E5FF,transparent); box-shadow:0 0 14px rgba(255,110,0,.7);}
+
+/* Zorro digital fantasma dentro de features (vector holo, no natural) */
+.asymmetric-grid .feature-panel:nth-child(1)::before,
+.asymmetric-grid .feature-panel:nth-child(2)::before{
+  content:""; position:absolute; right:-14px; bottom:-10px; width:150px; height:110px; opacity:.18; pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80'%3E%3Cg fill='none' stroke='%2300E5FF' stroke-width='3'%3E%3Cpolygon points='10,8 28,22 16,34'/%3E%3Cpolygon points='90,8 72,22 84,34'/%3E%3Cpolygon points='28,22 50,30 72,22 50,62 18,48'/%3E%3C/g%3E%3Ccircle cx='38' cy='40' r='4' fill='%23FF8A2A'/%3E%3Ccircle cx='62' cy='40' r='4' fill='%23FF8A2A'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+/* Cards: escaneo holo al hover */
+.cmd-card{overflow:hidden;}
+.cmd-card::before{content:""; position:absolute; inset:0; pointer-events:none; opacity:0; transition:opacity .25s ease; background:linear-gradient(115deg,transparent 30%,rgba(0,229,255,.20) 48%,rgba(255,170,80,.20) 55%,transparent 70%); background-size:250% 100%; background-position:120% 0;}
+.cmd-card:hover::before{opacity:1; background-position:-40% 0; transition:opacity .25s ease, background-position .7s ease;}
+
+/* Gacha: marco digital + sweep */
+.gacha-card-item::after{content:""; position:absolute; top:0; bottom:0; width:55%; left:-70%; pointer-events:none; z-index:3; background:linear-gradient(105deg,transparent,rgba(0,229,255,.28),rgba(255,190,110,.30),transparent); transform:skewX(-18deg); transition:left .65s ease;}
+.gacha-card-item:hover::after{left:115%;}
+.gacha-card-item.rarity-ur{outline:1px solid rgba(255,200,60,.8); outline-offset:-1px;}
+.gacha-card-item.rarity-ssr{outline:1px solid rgba(255,140,50,.6); outline-offset:-1px;}
+
+/* Ranking: corona digital */
+.podium-box.rank-1::before{content:""; display:block; width:54px; height:22px; margin:0 auto 6px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 22'%3E%3Cpolygon points='4,20 10,4 20,14 27,2 34,14 44,4 50,20' fill='%23FFB020'/%3E%3Ccircle cx='10' cy='4' r='3' fill='%2300E5FF'/%3E%3Ccircle cx='27' cy='2' r='3.5' fill='%23FFF3D0'/%3E%3Ccircle cx='44' cy='4' r='3' fill='%2300E5FF'/%3E%3C/svg%3E") center/contain no-repeat; filter:drop-shadow(0 0 8px rgba(255,180,0,.8));}
+
+/* Vincular: tuberias de datos entre pasos + isotipo Fox digital */
+.pairing-step:not(:last-child)::after{content:""; position:absolute; left:21px; top:38px; bottom:-14px; width:2px; background:repeating-linear-gradient(180deg,#FF8A2A 0 6px,#00E5FF 6px 9px,transparent 9px 13px); opacity:.7; box-shadow:0 0 8px rgba(0,229,255,.5);}
+.code-display-box::before{content:""; display:block; width:64px; height:44px; margin:0 auto 4px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 72'%3E%3Cg fill='none' stroke='%23FF8A2A' stroke-width='4'%3E%3Cpolygon points='12,6 30,24 18,36'/%3E%3Cpolygon points='88,6 70,24 82,36'/%3E%3Cpolygon points='30,24 50,32 70,24 50,58 20,44'/%3E%3C/g%3E%3Ccircle cx='38' cy='42' r='4' fill='%2300E5FF'/%3E%3Ccircle cx='62' cy='42' r='4' fill='%2300E5FF'/%3E%3C/svg%3E") center/contain no-repeat; filter:drop-shadow(0 0 12px rgba(255,120,20,.8));}
+
+/* Actividad: riel digital lateral */
+.feed-item{border-left:3px solid rgba(255,130,30,.65) !important;}
+.feed-item:hover{border-left-color:#00E5FF !important;}
+
+/* Boton primario: pulso cyber */
+@keyframes foxBtnPulse{0%,100%{box-shadow:0 0 0 1px rgba(255,190,120,.55),0 10px 28px rgba(255,80,0,.45),0 0 22px rgba(255,110,0,.30)}50%{box-shadow:0 0 0 1px rgba(0,229,255,.65),0 12px 32px rgba(255,80,0,.55),0 0 38px rgba(0,229,255,.30)}}
+.btn-primary{animation:foxBtnPulse 2.6s ease-in-out infinite;}
+.btn-primary:hover:not(:disabled){animation:none;}
+
+section[id]{scroll-margin-top:84px;}
+
+/* Modo claro */
+[data-theme="light"] body::before{background:radial-gradient(circle at 80% 8%,rgba(255,110,0,.16),transparent 45%),radial-gradient(circle at 12% 90%,rgba(0,180,220,.16),transparent 45%),linear-gradient(165deg,#F4F8FF,#FFF4E6 60%,#EAF7FA) !important;}
+[data-theme="light"] .hero::before{opacity:.35;}
+[data-theme="light"] .hero::after{opacity:.28;}
+[data-theme="light"] .feature-panel,[data-theme="light"] .pair-card,[data-theme="light"] .hero-preview-box{background-image:linear-gradient(rgba(0,140,170,.4),rgba(0,140,170,.4)),linear-gradient(rgba(0,140,170,.4),rgba(0,140,170,.4)),linear-gradient(rgba(255,110,0,.6),rgba(255,110,0,.6)),linear-gradient(rgba(255,110,0,.6),rgba(255,110,0,.6)),linear-gradient(145deg,#FFFFFF,#FFF3E2) !important; background-size:28px 2px,2px 28px,28px 2px,2px 28px,auto !important; background-position:12px 12px,12px 12px,calc(100% - 12px) calc(100% - 12px),calc(100% - 12px) calc(100% - 12px),0 0 !important; background-repeat:no-repeat !important;}
+[data-theme="light"] .main-content::before{opacity:.4;}
+
+
+/* ============================================================
+   FOX - REDESENO POR PARTES (ordenado, solo CSS + FoxType)
+   PARTE 1: Hero + titulos principales
+   Bot intacto: sin cambios en HTML/JS/server.
+   ============================================================ */
+@font-face{
+  font-family:"FoxType";
+  src:url("../fonts/FoxType-Bold.ttf") format("truetype");
+  font-weight:700; font-style:normal; font-display:swap;
+}
+/* Linea alta para que las orejitas no se corten */
+.hero-headline,.section-headline,.brand-link span{
+  font-family:"FoxType","Orbitron",sans-serif !important;
+  line-height:1.28 !important;
+}
+.hero-headline{padding-top:.12em; text-transform:uppercase;}
+.section-headline{padding-top:.10em;}
+/* PARTE 1 - Hero ordenado: titular, bajada y botones en columna limpia */
+.hero-grid{align-items:center !important; gap:2.2rem !important;}
+.hero-sub{line-height:1.65 !important; max-width:56ch !important;}
+.hero-actions{gap:12px !important;}
+/* Terminal del hero: marco cyber + esquinas HUD (ya en v3, reforzado) */
+.hero-preview-box{border-radius:4px !important;}
+/* Badge del hero centrado en la columna texto en desktop */
+@media (min-width:900px){
+  .hero-grid>div:first-child{display:flex; flex-direction:column; align-items:flex-start;}
+}
+
+
+/* ============================================================
+   FOX - PARTE 2: Libreria por secciones + arreglos de captura
+   Boton VER que lleva directo a cada parte. Solo CSS + anchors
+   agregados en index.html (sin tocar JS/server/API).
+   ============================================================ */
+
+/* --- Arreglo captura: metricas que se cortaban --- */
+.metric-cell{min-width:0 !important; overflow:hidden !important;}
+.metric-num{font-size:clamp(1.05rem,4.2vw,1.7rem) !important; white-space:nowrap !important; overflow:hidden !important; text-overflow:ellipsis !important; line-height:1.15 !important;}
+.metric-label{line-height:1.35 !important;}
+/* Los hilos del hero no tapan texto en movil */
+@media (max-width:640px){
+  .hero::before{width:210px !important; height:140px !important; opacity:.32 !important; right:-40px !important;}
+  .hero::after{width:180px !important; height:120px !important; opacity:.26 !important;}
+  .metric-num{font-size:clamp(.95rem,5vw,1.25rem) !important;}
+}
+
+/* --- Libreria FOX: indice de partes con boton Ver --- */
+.fox-library{padding:22px 0 6px;}
+.fox-library-title{
+  font-family:"FoxType","Orbitron",sans-serif !important; font-size:var(--text-xs);
+  letter-spacing:.22em; text-transform:uppercase; color:#FF9A3D !important;
+  text-shadow:0 0 14px rgba(255,110,0,.45); margin-bottom:12px; line-height:1.4;
+}
+.fox-library-grid{display:grid; grid-template-columns:1fr; gap:10px;}
+@media (min-width:640px){.fox-library-grid{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:1024px){.fox-library-grid{grid-template-columns:repeat(3,1fr);}}
+.fox-lib-item{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  background:linear-gradient(145deg,rgba(16,20,32,.92),rgba(7,9,14,.96)) !important;
+  border:1px solid rgba(255,140,50,.35) !important; border-radius:6px;
+  padding:14px 16px; min-height:64px; position:relative; overflow:hidden;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+}
+.fox-lib-item::before{content:""; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg,transparent,#FF7A1A,#00E5FF,transparent);}
+.fox-lib-info{min-width:0;}
+.fox-lib-num{font-family:"FoxType",monospace; font-size:.72rem; color:#00E5FF !important; letter-spacing:.14em; display:block; margin-bottom:2px;}
+.fox-lib-name{font-weight:700; color:#FFF3E0 !important; font-size:1rem; line-height:1.25; display:block;}
+.fox-lib-desc{font-size:.82rem; color:#9BA3B8 !important; line-height:1.35; display:block; margin-top:2px;}
+.fox-lib-btn{
+  flex-shrink:0; display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:44px; min-width:76px; padding:0 16px; border-radius:4px;
+  background:linear-gradient(135deg,#FF6A00,#FF2A4D) !important; color:#fff !important;
+  font-family:"FoxType","Orbitron",sans-serif; font-size:.78rem; letter-spacing:.10em; text-transform:uppercase;
+  box-shadow:0 6px 18px rgba(255,90,0,.40), inset 0 1px 0 rgba(255,255,255,.25);
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+}
+.fox-lib-btn:active{transform:translateY(1px);}
+/* Anclas: que el header sticky no tape el titulo de cada parte */
+#fox-inicio,#fox-capacidades,#fox-comandos,#fox-faq{scroll-margin-top:92px;}
+/* Resalte suave al llegar a una parte */
+#fox-capacidades:target,#fox-comandos:target,#fox-faq:target{outline:1px solid rgba(0,229,255,.45); outline-offset:-1px;}
+[data-theme="light"] .fox-lib-item{background:linear-gradient(145deg,#FFFFFF,#FFF3E2) !important; border-color:rgba(255,110,0,.45) !important;}
+[data-theme="light"] .fox-lib-name{color:#2B1600 !important;}
+[data-theme="light"] .fox-lib-desc{color:#5C4632 !important;}
+
+
+/* ============================================================
+   FOX - PARTE 2 fix: SOLO una parte visible a la vez
+   Sin JS nuevo: usa :target. Al tocar VER se muestra solo
+   esa seccion y se ocultan las demas partes del Inicio.
+   Volver (#fox-libreria) restaura la libreria.
+   ============================================================ */
+
+/* Estado inicial (sin :target): Inicio + libreria visibles,
+   el resto de partes ocultas */
+#fox-capacidades,#fox-comandos,#fox-faq{display:none !important;}
+
+/* Al abrir UNA parte: mostrar solo esa, ocultar hero+libreria+demas */
+body:has(#fox-capacidades:target) #fox-inicio,
+body:has(#fox-comandos:target) #fox-inicio,
+body:has(#fox-faq:target) #fox-inicio{display:none !important;}
+body:has(#fox-capacidades:target) #fox-capacidades,
+body:has(#fox-comandos:target) #fox-comandos,
+body:has(#fox-faq:target) #fox-faq{display:block !important;}
+
+/* Boton Volver a la libreria dentro de cada parte abierta */
+.fox-back{
+  display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 18px;
+  margin-bottom:18px; border-radius:4px; color:#fff !important;
+  background:linear-gradient(135deg,#FF6A00,#FF2A4D) !important;
+  font-family:"FoxType","Orbitron",sans-serif; font-size:.8rem; letter-spacing:.10em; text-transform:uppercase;
+  box-shadow:0 6px 18px rgba(255,90,0,.40);
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+}
+/* Fallback navegadores sin :has (muestra todo, no rompe nada):
+   si no hay :has, las partes quedan visibles por la regla de abajo
+   solo cuando el navegador lo soporte via @supports */
+@supports not selector(:has(*)){
+  #fox-capacidades,#fox-comandos,#fox-faq{display:block !important;}
+}
+
+.fox-art{border:1px solid #25daee52;border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#ff6c202e,transparent 65%),linear-gradient(150deg,#131624,#080b13 65%,#17101b);box-shadow:0 0 28px #00dcff1a;margin-bottom:14px}.fox-art svg{width:100%;height:auto;max-height:240px;display:block}.fox-art-caption{display:flex;justify-content:space-between;color:#a5f5ff;font-size:10px;letter-spacing:.16em;font-weight:700;padding:0 15px 12px}.hero::before,.hero::after{pointer-events:none!important}.metric-cell{overflow:visible!important;min-width:0}.metric-num{white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere}.fox-lib-btn:focus-visible,.fox-back:focus-visible{outline:3px solid #81f5ff;outline-offset:4px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
