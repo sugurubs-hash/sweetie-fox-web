@@ -20,6 +20,9 @@ app.use((req, res, next) => {
 
 const PORT = Number(process.env.SERVER_PORT || process.env.PORT || 3000);
 const BOT_API_URL = (process.env.BOT_API_URL || 'https://bot.brayanrk.com').replace(/\/+$/, '');
+const FOX_KEY = process.env.GEMINI_API_KEY || '';
+const FOX_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const foxCounts = new Map();
 
 function gitCmd(cmd) {
     try {
@@ -293,6 +296,24 @@ app.get(['/api/gacha/image/:id', '/assets/gacha/:id'], (req, res) => {
     } catch (_) {
         res.status(404).end();
     }
+});
+
+
+// ─── FOXITO IA (solo preguntas; nunca ejecuta acciones del bot) ───
+app.post('/api/foxito/preguntar', express.json({limit:'8kb'}), async (req,res)=>{
+  try{
+    if(!FOX_KEY) return res.status(503).json({ok:false,error:'sin_configurar'});
+    let ip=(req.headers['cf-connecting-ip']||req.headers['x-forwarded-for']||req.ip||'').toString().split(',')[0].trim()||'unknown';
+    const now=Date.now(); let r=foxCounts.get(ip); if(!r||r.reset<now){r={n:0,reset:now+60000};foxCounts.set(ip,r);} r.n++; if(r.n>10) return res.status(429).json({ok:false,error:'limite'});
+    const pregunta=String((req.body&&req.body.pregunta)||'').trim().slice(0,400); if(!pregunta) return res.status(400).json({ok:false,error:'pregunta_vacia'});
+    const SYSTEM=`Eres Foxito, guía de la web Sweetie Fox. Secciones: Inicio, Capacidades, Comandos, Preguntas, Vincular, Ranking, Cartas y Actividad. No tienes datos en vivo ni ejecutas acciones del bot. No pidas claves, contraseñas ni códigos. Responde breve en español.`;
+    const payload=JSON.stringify({systemInstruction:{parts:[{text:SYSTEM}]},contents:[{role:'user',parts:[{text:pregunta}]}],generationConfig:{maxOutputTokens:350,temperature:0.6}});
+    const upstream=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${FOX_MODEL}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':FOX_KEY},body:payload,signal:AbortSignal.timeout(20000)});
+    const data=await upstream.json().catch(()=>({}));
+    const text=(data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts||[]).map(p=>p.text||'').join('').trim();
+    if(!upstream.ok||!text) return res.status(502).json({ok:false,error:'ia_no_disponible'});
+    return res.json({ok:true,respuesta:text.slice(0,4000)});
+  }catch(e){ return res.status(502).json({ok:false,error:'ia_no_disponible'}); }
 });
 
 // Proxy transparente para endpoints API
